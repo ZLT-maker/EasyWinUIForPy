@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easywinui"
+version = "0.1.0"
+description = "用类似 Tkinter 的语法快速编写 WinUI / Fluent 风格界面（基于 PyQt5 + PyQt-Fluent-Widgets）"
+requires-python = ">=3.9"
+dependencies = [
+    "PyQt5>=5.15",
+    "PyQt-Fluent-Widgets>=1.5",
+]
+
+[tool.setuptools.packages.find]
+include = ["easywinui*"]
